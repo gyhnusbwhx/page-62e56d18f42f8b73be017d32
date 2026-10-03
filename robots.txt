@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-f4961374b1.jfggsc.cn/sitemap.xml
